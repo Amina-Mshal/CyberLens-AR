@@ -1,5 +1,30 @@
 # CyberLens AR - AI-Powered Network Device Security Scanner
 
+## Project information
+
+| | |
+|---|---|
+| **Course** | AI-Driven Augmented Reality |
+| **School** | ENSA Tanger |
+| **Academic year** | 2026-2027 |
+
+## Team
+
+| Member |
+|---|
+| Amina MSHAL |
+| Loubna AZIZOU |
+| Douaa ARDCHIR |
+| Maryam LAKRIM |
+| Mariam KACEM OUALI |
+
+## Project status
+
+- Backend (FastAPI): tested, 23 automated tests pass.
+- Mobile app (Flutter): tested on a physical Android phone (USB cable). Scan, analysis, dashboard and AR view work.
+
+
+
 Point a phone camera at a router/switch label -> on-device OCR -> device identification (user-confirmed) ->
 vulnerability lookup (NIST NVD, CISA KEV, CIRCL fallback) -> AR-style overlay with findings.
 
@@ -48,4 +73,4 @@ In the app: **Start scanning -> Samples** -> pick a label -> *Extract text* -> c
 ## Known limitations (read before demoing)
 * **AR is a camera-overlay HUD**, not ARCore world-tracking (see documentation/architecture.md). Optional "Live re-scan" re-OCRs every 4 s.
 * Live latest-firmware lookup is not possible generically (vendors publish no common feed); only portal links are given.
-* The Flutter app **could not be compiled or run** in the environment where this project was generated. See documentation/testing.md.
+
